@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>SkillBridge</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<!-- Loader -->
+
+<div id="loader">
+<div class="spinner"></div>
+</div>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold">
+SkillBridge
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navMenu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse"
+id="navMenu">
+
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item">
+<a class="nav-link active" href="#home">
+Home
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#internships">
+Internships
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="dashboard.html">
+Dashboard
+</a>
+</li>
+
+<li class="nav-item ms-lg-3">
+
+<button class="btn btn-success"
+data-bs-toggle="modal"
+data-bs-target="#loginModal">
+
+Login
+
+</button>
+
+</li>
+
+<li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+
+<button class="btn btn-outline-light"
+id="darkModeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Hero -->
+
+<section id="home">
+
+<div id="heroCarousel"
+class="carousel slide"
+data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=60&w=700"
+class="d-block w-100 carousel-img">
+
+<div class="carousel-caption">
+
+<h1 id="typing"></h1>
+
+<p>
+Find internships from top companies
+</p>
+
+<a href="register.html"
+class="btn btn-success btn-lg">
+
+Get Started
+
+</a>
+
+</div>
+
+</div>
+
+<div class="carousel-item">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=60&w=700"
+class="d-block w-100 carousel-img">
+
+<div class="carousel-caption">
+
+<h1>
+Build Your Career
+</h1>
+
+<p>
+Modern internship portal
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<button class="carousel-control-prev"
+type="button"
+data-bs-target="#heroCarousel"
+data-bs-slide="prev">
+
+<span class="carousel-control-prev-icon"></span>
+
+</button>
+
+<button class="carousel-control-next"
+type="button"
+data-bs-target="#heroCarousel"
+data-bs-slide="next">
+
+<span class="carousel-control-next-icon"></span>
+
+</button>
+
+</div>
+
+</section>
+
+<!-- Counter -->
+
+<section class="container py-5">
+
+<div class="row text-center g-4">
+
+<div class="col-md-4">
+
+<div class="counter-box shadow-sm">
+
+<h1 class="counter"
+data-target="1500">
+
+0
+
+</h1>
+
+<p>Students</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="counter-box shadow-sm">
+
+<h1 class="counter"
+data-target="250">
+
+0
+
+</h1>
+
+<p>Internships</p>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="counter-box shadow-sm">
+
+<h1 class="counter"
+data-target="500">
+
+0
+
+</h1>
+
+<p>Placements</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Search -->
+
+<section class="container mb-5">
+
+<div class="input-group shadow-sm">
+
+<span class="input-group-text bg-success text-white">
+
+<i class="fa fa-search"></i>
+
+</span>
+
+<input type="text"
+class="form-control"
+id="searchInput"
+placeholder="Search internships...">
+
+</div>
+
+</section>
+
+<!-- Internship Cards -->
+
+<section id="internships"
+class="container py-5">
+
+<h2 class="text-center fw-bold mb-5">
+Popular Internships
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4 internship-card">
+
+<div class="card shadow-sm h-100">
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=60&w=700"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Frontend Developer</h5>
+
+<p>
+HTML CSS JavaScript Bootstrap
+</p>
+
+<span class="badge bg-success">
+₹15K/month
+</span>
+
+<p class="mt-2">
+Deadline: June 20
+</p>
+
+<button class="btn btn-success applyBtn mt-2">
+Apply Now
+</button>
+
+<button class="btn btn-outline-success saveBtn mt-2">
+Save Job
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4 internship-card">
+
+<div class="card shadow-sm h-100">
+
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=60&w=700"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>Backend Developer</h5>
+
+<p>
+NodeJS Express MongoDB
+</p>
+
+<span class="badge bg-success">
+₹18K/month
+</span>
+
+<p class="mt-2">
+Deadline: June 25
+</p>
+
+<button class="btn btn-success applyBtn mt-2">
+Apply Now
+</button>
+
+<button class="btn btn-outline-success saveBtn mt-2">
+Save Job
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4 internship-card">
+
+<div class="card shadow-sm h-100">
+
+<img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=60&w=700"
+class="card-img-top">
+
+<div class="card-body">
+
+<h5>AI/ML Engineer</h5>
+
+<p>
+Python TensorFlow Machine Learning
+</p>
+
+<span class="badge bg-success">
+₹25K/month
+</span>
+
+<p class="mt-2">
+Deadline: July 1
+</p>
+
+<button class="btn btn-success applyBtn mt-2">
+Apply Now
+</button>
+
+<button class="btn btn-outline-success saveBtn mt-2">
+Save Job
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Testimonials -->
+
+<section class="container py-5">
+
+<h2 class="text-center fw-bold mb-5">
+Testimonials
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card p-4 shadow-sm">
+
+<p>
+SkillBridge helped me get my first internship.
+</p>
+
+<h6 class="mt-3">
+Rahul Sharma
+</h6>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4 shadow-sm">
+
+<p>
+Amazing platform for students.
+</p>
+
+<h6 class="mt-3">
+Ananya Reddy
+</h6>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card p-4 shadow-sm">
+
+<p>
+Very modern and responsive UI.
+</p>
+
+<h6 class="mt-3">
+Harsha Vardhan
+</h6>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Newsletter -->
+
+<section class="newsletter-section py-5 text-white">
+
+<div class="container text-center">
+
+<h2>
+Subscribe for Updates
+</h2>
+
+<div class="row justify-content-center mt-4">
+
+<div class="col-md-6">
+
+<div class="input-group">
+
+<input type="email"
+class="form-control"
+placeholder="Enter your email">
+
+<button class="btn btn-dark">
+Subscribe
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="bg-dark text-white pt-5 pb-3">
+
+<div class="container text-center">
+
+<h4>SkillBridge</h4>
+
+<p>
+Internship Management System
+</p>
+
+<div class="d-flex justify-content-center gap-4 mt-3">
+
+<i class="fab fa-linkedin fa-lg"></i>
+<i class="fab fa-github fa-lg"></i>
+<i class="fab fa-instagram fa-lg"></i>
+
+</div>
+
+<hr>
+
+<p>
+© 2026 SkillBridge
+</p>
+
+</div>
+
+</footer>
+
+<!-- Login Modal -->
+
+<div class="modal fade"
+id="loginModal">
+
+<div class="modal-dialog">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5>Login</h5>
+
+<button class="btn-close"
+data-bs-dismiss="modal"></button>
+
+</div>
+
+<div class="modal-body">
+
+<form id="loginForm">
+
+<div class="mb-3">
+
+<label>Email</label>
+
+<input type="email"
+class="form-control"
+id="loginEmail"
+required>
+
+</div>
+
+<div class="mb-3 position-relative">
+
+<label>Password</label>
+
+<input type="password"
+class="form-control"
+id="loginPassword"
+required>
+
+<i class="fa-solid fa-eye password-toggle"
+onclick="toggleLoginPassword()"></i>
+
+</div>
+
+<button class="btn btn-success w-100">
+Login
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<button id="topBtn">
+↑
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({
+duration:700,
+once:true
+});
+</script>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
